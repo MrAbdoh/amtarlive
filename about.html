@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#092331">
+  <title>عن أمتار | ألبوم شاطئ أمتار</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./album.css">
+</head>
+<body class="about-page">
+  <header class="site-header about-header">
+    <a class="brand" href="./index.html" aria-label="أمتار، الرئيسية">
+      <svg class="mark" viewBox="0 0 52 52" aria-hidden="true"><path d="M7 29 26 9l19 20M13 30V23m26 7v-7M7 36c7-5 12-5 19 0s12 5 19 0M7 43c7-5 12-5 19 0s12 5 19 0"/></svg>
+      <span><strong>أمتار</strong><small>AMTAR.LIVE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="التنقل الرئيسي">
+      <a class="header-contact" href="./index.html">الرئيسية</a>
+      <a class="header-contact" href="https://wa.me/212601555902" target="_blank" rel="noopener">واتساب ↗</a>
+    </nav>
+  </header>
+  <main class="about-main">
+    <section class="about-intro">
+      <div class="eyebrow"><span class="line"></span> دليل المكان</div>
+      <h1>اكتشف <em>أمتار</em></h1>
+      <p>جولة بالصور في شاطئ أمتار والكورنيش والطبيعة المحيطة به، في إقليم شفشاون شمال المغرب.</p>
+    </section>
+    <section class="album" aria-label="ألبوم صور أمتار">
+      <div class="album-heading">
+        <div><span class="album-kicker">من ألبوم المكان</span><h2>معرض الصور</h2></div>
+        <span class="photo-total">68 صورة</span>
+      </div>
+      <div class="album-stage" id="stage" tabindex="0" aria-label="عارض الصور، استخدم الأسهم للتنقل">
+        <div class="stage-bg" id="stage-bg"></div>
+        <img id="album-image" src="./assets/album/originals/coast-027.jpg" alt="منظر جوي لأمتار والكورنيش" fetchpriority="high">
+        <button id="expand" class="stage-expand" aria-label="فتح الصورة بملء الشاشة">تكبير ↗</button>
+        <button id="prev" class="stage-arrow prev" aria-label="الصورة السابقة">→</button>
+        <button id="next" class="stage-arrow next" aria-label="الصورة التالية">←</button>
+        <div class="stage-count" id="count" dir="ltr">01 / 68</div>
+      </div>
+      <div class="album-controls">
+        <p id="caption">منظر جوي لأمتار والكورنيش</p>
+        <button id="autoplay" class="glass" aria-pressed="true">إيقاف العرض التلقائي</button>
+      </div>
+      <div class="progress-track" aria-hidden="true"><span id="progress"></span></div>
+      <div class="thumb-rail" id="thumbs" aria-label="اختيار صورة"></div>
+      <p class="album-note">اختر أي صورة من الشريط، أو اسحب للانتقال بين الصور. اضغط «تكبير» لعرض الصورة بجودتها الأصلية.</p>
+    </section>
+    <section class="about-cta">
+      <div><h2>تبحث عن منزل في أمتار؟</h2><p>شاهد جولة المنزل الساحلي وتواصل معنا عبر واتساب.</p></div>
+      <a href="./index.html" class="primary">اكتشف جولة المنزل ←</a>
+    </section>
+  </main>
+  <dialog id="lightbox" aria-label="عرض الصورة بحجم كبير">
+    <button id="light-close" class="light-close" aria-label="إغلاق الصورة">×</button>
+    <button id="light-prev" class="stage-arrow prev" aria-label="الصورة السابقة">→</button>
+    <img id="light-image" alt="">
+    <button id="light-next" class="stage-arrow next" aria-label="الصورة التالية">←</button>
+    <p id="light-caption"></p>
+  </dialog>
+  <script type="module" src="./album.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+.about-page{background:radial-gradient(ellipse at 20% 0,#17465a,transparent 38%),#071d29;min-height:100vh}
+.about-header{border-bottom:1px solid var(--border)}
+.about-main{width:min(1280px,100%);margin:auto;padding:0 clamp(20px,5vw,72px) 48px}
+.about-intro{padding:clamp(35px,6vw,85px) 0 clamp(26px,4vw,55px);max-width:800px}
+.about-intro h1{font-size:clamp(52px,7vw,104px);margin:12px 0 9px;line-height:1.15}
+.about-intro p,.about-cta p{font-size:clamp(17px,1.5vw,22px);line-height:1.8;color:#ccdcdf;margin:0}
+.album{border:1px solid var(--border);border-radius:22px;background:#0c2936;padding:clamp(12px,2.2vw,30px);box-shadow:0 24px 70px #03131d66}
+.album-heading,.album-controls,.about-cta{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.album-heading{margin-bottom:17px}.album-kicker{font-size:13px;color:var(--gold)}.album-heading h2,.about-cta h2{font-size:clamp(25px,3vw,40px);margin:3px 0 0}
+.photo-total{color:var(--gold);border:1px solid #e3bd7855;border-radius:30px;padding:7px 14px;font-size:14px;white-space:nowrap}
+.album-stage{position:relative;isolation:isolate;overflow:hidden;border-radius:15px;background:#05151e;height:clamp(290px,60vw,620px);outline-offset:4px;touch-action:pan-y}
+.stage-bg{position:absolute;inset:-20px;z-index:-1;background-size:cover;background-position:center;filter:blur(22px) brightness(.35)}
+#album-image{width:100%;height:100%;object-fit:contain;display:block}
+.stage-arrow,.stage-expand,.light-close{position:absolute;z-index:2;border:1px solid #ffffff55;background:#092331ce;color:white;backdrop-filter:blur(8px);display:grid;place-items:center}
+.stage-arrow,.light-close{width:46px;height:46px;border-radius:50%;font-size:23px}
+.stage-arrow{top:50%;transform:translateY(-50%)}.stage-arrow:hover,.stage-expand:hover,.light-close:hover{background:#17465a}
+.stage-arrow.prev{right:12px}.stage-arrow.next{left:12px}
+.stage-expand{top:12px;left:12px;border-radius:20px;padding:8px 13px;font-size:14px}
+.stage-count{position:absolute;bottom:12px;right:12px;background:#071d29d9;border:1px solid #ffffff44;color:white;border-radius:20px;padding:7px 12px;font:14px Arial,sans-serif;letter-spacing:1px}
+.album-controls{padding:14px 0 8px}.album-controls p{font-size:18px;font-weight:bold;margin:0}.album-controls button{font-size:13px;min-height:40px}
+.progress-track{height:3px;background:#ffffff20;border-radius:5px;overflow:hidden;margin:4px 0 16px;direction:rtl}
+#progress{height:100%;display:block;width:0;background:var(--gold)}
+.thumb-rail{display:flex;gap:9px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#587581 transparent;padding:4px 2px 10px;scroll-snap-type:x proximity}
+.thumb-rail button{flex:none;width:100px;height:70px;border:2px solid transparent;padding:2px;background:#071d29;border-radius:9px;opacity:.66;scroll-snap-align:center}
+.thumb-rail button[aria-current=true]{border-color:var(--gold);opacity:1}.thumb-rail img{width:100%;height:100%;object-fit:cover;border-radius:5px}
+.album-note{color:var(--muted);font-size:14px;line-height:1.7;margin:9px 0 0}
+.about-cta{margin-top:30px;padding:25px 0;border-top:1px solid var(--border)}.about-cta h2{font-size:25px}.about-cta p{font-size:16px}
+#lightbox{width:calc(100% - 24px);max-width:none;height:calc(100svh - 24px);max-height:none;background:#06151e;border:1px solid var(--border);overflow:hidden}
+#lightbox[open]{display:flex;align-items:center;justify-content:center}
+#light-image{max-width:100%;max-height:calc(100% - 65px);object-fit:contain}
+.light-close{top:12px;left:12px}.light-close:hover{background:#17465a}
+#light-caption{position:absolute;bottom:8px;margin:0;color:var(--cream);font-size:16px}
+@media(max-width:700px){.about-intro{padding:30px 0 22px}.album{border-radius:15px}.album-stage{height:clamp(260px,65vw,430px)}.stage-arrow,.light-close{width:40px;height:40px}.stage-arrow.prev{right:6px}.stage-arrow.next{left:6px}.album-controls{align-items:flex-start;flex-direction:column;gap:6px}.thumb-rail button{width:78px;height:58px}.about-cta{align-items:flex-start;flex-direction:column}.about-header .header-contact{font-size:13px;padding:8px 10px}}
